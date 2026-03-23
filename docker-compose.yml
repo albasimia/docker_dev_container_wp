@@ -10,6 +10,7 @@ services:
     volumes:
       - ./src:/var/www/html
       - wp_uploads:/var/www/html/wp-content/uploads
+      - ./docker/php/bashrc:/root/.bashrc:ro
     environment:
       WP_VERSION: ${WP_VERSION}
       DB_HOST: ${DB_HOST}

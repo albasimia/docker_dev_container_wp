@@ -1,0 +1,32 @@
+# /root/.bashrc for WordPress dev container
+
+# safer defaults
+set -o vi
+
+# basic aliases
+alias ll='ls -alF'
+alias la='ls -A'
+alias l='ls -CF'
+alias ..='cd ..'
+alias ...='cd ../..'
+alias c='clear'
+
+# docker/dev convenience
+alias src='cd /var/www/html'
+alias wpcontent='cd /var/www/html/wp-content'
+alias themes='cd /var/www/html/wp-content/themes'
+alias plugins='cd /var/www/html/wp-content/plugins'
+
+# php / wp helpers
+alias phpv='php -v'
+alias art='php artisan'
+alias wp='php /usr/local/bin/wp'
+
+# color prompt
+export PS1='\[\e[1;32m\]\u@\h\[\e[0m\]:\[\e[1;34m\]\w\[\e[0m\]\$ '
+
+# local project bin path
+export PATH="/var/www/html/vendor/bin:$PATH"
+
+# start in workspace
+cd /var/www/html 2>/dev/null || true
